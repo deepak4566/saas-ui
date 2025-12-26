@@ -1,0 +1,51 @@
+{
+	"compilerOptions": {
+		"allowJs": true,
+		"composite": false,
+		"esModuleInterop": true,
+		"forceConsistentCasingInFileNames": true,
+		"incremental": true,
+		"inlineSources": false,
+		"isolatedModules": true,
+		"module": "esnext",
+		"target": "es5",
+		"moduleResolution": "bundler",
+		"noUnusedLocals": false,
+		"noUnusedParameters": false,
+		"preserveWatchOutput": true,
+		"resolveJsonModule": true,
+		"skipLibCheck": true,
+		"strict": true,
+		"strictNullChecks": true,
+		"jsx": "preserve",
+		"lib": ["dom", "dom.iterable", "esnext"],
+		"noEmit": true,
+		"plugins": [{ "name": "next" }],
+		"paths": {
+			"@analytics": ["./modules/analytics"],
+			"@marketing/*": ["./modules/marketing/*"],
+			"@saas/*": ["./modules/saas/*"],
+			"@ui/*": ["./modules/ui/*"],
+			"@i18n": ["./lib/i18n-mock"],
+			"@i18n/*": ["./lib/i18n-mock"],
+			"@shared/*": ["./modules/shared/*"],
+			"content-collections": ["./.content-collections/generated"],
+			"@repo/config": ["./lib/config"],
+			"@repo/utils": ["./lib/utils"],
+			"@repo/i18n": ["./lib/i18n-mock"],
+			"@repo/auth/client": ["./lib/auth-client"],
+			"@repo/auth/lib/helper": ["./lib/auth-helper"],
+			"@repo/auth": ["./lib/auth-types"],
+			"@repo/payments/lib/helper": ["./lib/payments-helper"]
+		}
+	},
+	"include": [
+		"**/*.ts",
+		"**/*.tsx",
+		"**/*.cjs",
+		"**/*.mjs",
+		".next/types/**/*.ts",
+		"next-env.d.ts"
+	],
+	"exclude": ["node_modules", "dist", ".next", "build"]
+}
